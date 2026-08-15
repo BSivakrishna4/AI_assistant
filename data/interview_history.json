@@ -1,0 +1,102 @@
+[
+  {
+    "candidate_name": "john",
+    "role": "Python Developer",
+    "interview_mode": "Practice Mode",
+    "timestamp": "2026-08-15 11:02:17",
+    "average_score": 7.0,
+    "scores": [
+      10,
+      7,
+      9,
+      0,
+      9
+    ],
+    "questions": [
+      "What is the difference between the `==` operator and the `is` operator in Python?",
+      "How do you implement a safe default value for a function argument that expects a mutable list?",
+      "How would you refactor a large list comprehension to minimize memory usage during iteration?",
+      "How do you investigate a MemoryError in a Python application?",
+      "What is the purpose of the `yield` keyword in Python?"
+    ],
+    "answers": [
+      "== (Equality operator) → Compares the values of two objects.\nis (Identity operator) → Checks if two variables point to the same object in memory.",
+      "The default list [] is created once when the function is defined, not each time it’s called.",
+      "👉 Generators yield one item at a time, so they don’t build the whole list in memory. Perfect for huge datasets or streaming.",
+      "Reproduce & locate → Run with same inputs, note the exact line causing the error.\n\nCheck object sizes → Use len() or sys.getsizeof() to see how big your data structures are.",
+      "return → gives the whole result and ends the function.\n\nyield → gives one result, pauses, and can continue later."
+    ],
+    "topics": [
+      "Object Comparison and Identity in Python",
+      "Mutable Default Arguments in Python",
+      "Python Generator Expressions and Memory Optimization",
+      "Python Developer Fundamentals",
+      "Python Generators and Iterators"
+    ],
+    "evaluations": [
+      {
+        "score": 10,
+        "result": "Correct",
+        "correct_answer": "- `==` is the equality operator, used to check if the values of two objects are equal (invokes the `__eq__` method).\n- `is` is the identity operator, used to check if two variables point to the exact same object in memory (equivalent to comparing their `id()`).",
+        "topic_to_learn": "Object Comparison and Identity in Python"
+      },
+      {
+        "score": 7,
+        "result": "Partially Correct",
+        "correct_answer": "Use 'None' as the default value in the function definition. Inside the function, check if the argument is None and initialize it to a new list (e.g., `if arg is None: arg = []`).",
+        "topic_to_learn": "Mutable Default Arguments in Python"
+      },
+      {
+        "score": 9,
+        "result": "Correct",
+        "correct_answer": "Replace the square brackets `[]` of the list comprehension with parentheses `()` to convert it into a generator expression. This evaluates items lazily (one at a time on demand) instead of loading the entire list into memory, reducing memory complexity from O(N) to O(1).",
+        "topic_to_learn": "Python Generator Expressions and Memory Optimization"
+      },
+      {
+        "score": 0,
+        "result": "Incorrect",
+        "correct_answer": "Unable to complete AI evaluation. Please verify your Gemini API key and connection.",
+        "topic_to_learn": "Python Developer Fundamentals"
+      },
+      {
+        "score": 9,
+        "result": "Correct",
+        "correct_answer": "The `yield` keyword is used to temporarily suspend a function's execution and return a value to the caller, turning the function into a generator. Unlike `return`, which terminates the function, `yield` saves the function's state so it can resume right where it left off when next called. This allows for memory-efficient iteration over large or infinite data streams.",
+        "topic_to_learn": "Python Generators and Iterators"
+      }
+    ],
+    "final_summary": {
+      "overall_score": 7.0,
+      "overall_performance": "john completed the interview for Python Developer with an overall score of 7.0/10. Performance was generally good, with some areas requiring additional preparation.",
+      "skill_analysis": {
+        "Object Comparison and Identity in Python": 10.0,
+        "Mutable Default Arguments in Python": 7.0,
+        "Python Generator Expressions and Memory Optimization": 9.0,
+        "Python Developer Fundamentals": 0.0,
+        "Python Generators and Iterators": 9.0
+      },
+      "strong_areas": [
+        "Object Comparison and Identity in Python",
+        "Python Generator Expressions and Memory Optimization",
+        "Python Generators and Iterators"
+      ],
+      "weak_areas": [
+        "Python Developer Fundamentals"
+      ],
+      "study_recommendations": [
+        "Study Python Developer Fundamentals"
+      ]
+    },
+    "strong_areas": [
+      "Object Comparison and Identity in Python",
+      "Python Generator Expressions and Memory Optimization",
+      "Python Generators and Iterators"
+    ],
+    "weak_areas": [
+      "Python Developer Fundamentals"
+    ],
+    "recommended_preparation": [
+      "Study Python Developer Fundamentals"
+    ]
+  }
+]
